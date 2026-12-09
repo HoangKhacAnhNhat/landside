@@ -1,0 +1,29 @@
+{
+  "module": "Module 7 - AI Virtual PWP Sensor",
+  "feature": "feature_soil_moisture_percent",
+  "target": "target_pore_pressure_kpa",
+  "selected_model": "linear_regression",
+  "selection_rule": "Lowest validation MAE; test split was not used for model selection.",
+  "split_rows": {
+    "train": 71,
+    "validation": 81,
+    "test": 91
+  },
+  "training_feature_range_percent": [
+    15.0,
+    18.75
+  ],
+  "training_target_range_kpa": [
+    0.0,
+    0.0450408061523838
+  ],
+  "validation_feature_values_outside_training_range": 70,
+  "test_feature_values_outside_training_range": 80,
+  "scientific_limitations": [
+    "PWP labels are synthetic outputs from Module 3, not measured pore pressure.",
+    "Only one input feature (soil moisture) is used; wetting/drainage hysteresis may make the mapping non-unique.",
+    "Each split currently contains a different rainfall-duration scenario, so validation/test assess scenario transfer and may require extrapolation.",
+    "Only one training scenario and 71 training rows are currently available; results are preliminary."
+  ],
+  "model_file": "best_virtual_pwp_model.joblib"
+}

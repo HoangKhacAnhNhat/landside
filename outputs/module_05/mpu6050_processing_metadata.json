@@ -1,0 +1,15 @@
+{
+  "input": "Module 4 raw MPU6050 signals",
+  "filter": {
+    "type": "butterworth_lowpass",
+    "order": 4,
+    "cutoff_hz": 10.0
+  },
+  "window": {
+    "size_s": 1.0,
+    "stride_s": 1.0,
+    "partial_window": false
+  },
+  "feature_note": "Features are calculated from filtered signals. Acceleration magnitude RMS contains gravity; acc_dynamic_magnitude_rms is calculated after subtracting the per-window mean of each acceleration axis.",
+  "label_note": "synthetic_state is inherited from Module 4 programmed signal regimes, not an experimentally confirmed landslide label."
+}

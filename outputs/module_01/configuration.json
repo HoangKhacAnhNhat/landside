@@ -1,0 +1,62 @@
+{
+  "project_name": "landslide_simulation",
+  "geometry": {
+    "flume_length_m": 2.0,
+    "flume_width_m": 0.6,
+    "flume_height_m": 0.7,
+    "soil_depth_m": 0.45,
+    "slope_angle_deg": 20.0
+  },
+  "soil": {
+    "soil_type": "coarse_sand"
+  },
+  "initial": {
+    "moisture_initial_percent": 15.0
+  },
+  "rainfall": {
+    "intensity_mm_h": 90.0,
+    "durations_min": [
+      10,
+      20,
+      30
+    ]
+  },
+  "simulation": {
+    "time_step_min": 1,
+    "post_rain_duration_min": 60
+  },
+  "moisture_model": {
+    "gain_percent_per_mm": 0.25,
+    "drainage_time_constant_min": 180.0,
+    "minimum_moisture_percent": 0.0,
+    "maximum_moisture_percent": 100.0
+  },
+  "scenarios": [
+    {
+      "scenario_id": "R90_T10",
+      "rainfall_intensity_mm_h": 90.0,
+      "rainfall_duration_min": 10,
+      "rainfall_total_mm": 15.0,
+      "moisture_initial_percent": 15.0
+    },
+    {
+      "scenario_id": "R90_T20",
+      "rainfall_intensity_mm_h": 90.0,
+      "rainfall_duration_min": 20,
+      "rainfall_total_mm": 30.0,
+      "moisture_initial_percent": 15.0
+    },
+    {
+      "scenario_id": "R90_T30",
+      "rainfall_intensity_mm_h": 90.0,
+      "rainfall_duration_min": 30,
+      "rainfall_total_mm": 45.0,
+      "moisture_initial_percent": 15.0
+    }
+  ],
+  "notes": [
+    "Các giá trị cấu hình hiện tại là giả định ban đầu.",
+    "Cường độ mưa cố định; chỉ thay đổi thời gian mưa.",
+    "Không sử dụng rho_d, porosity, c', phi', Ks hoặc tham số cơ học/thủy lực chưa đo."
+  ]
+}

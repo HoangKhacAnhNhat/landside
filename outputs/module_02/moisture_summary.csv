@@ -1,0 +1,4 @@
+﻿scenario_id,initial_moisture_percent,peak_moisture_percent,peak_time_min,final_moisture_percent,rainfall_total_mm
+R90_T10,15.0,18.75,10.0,17.68699241465171,15.0
+R90_T20,15.0,22.5,20.0,20.37398482930342,30.0
+R90_T30,15.0,26.25,30.0,23.06097724395513,45.0

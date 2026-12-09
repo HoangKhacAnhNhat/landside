@@ -1,0 +1,15 @@
+{
+  "sample_rate_hz": 50,
+  "units": {
+    "accelerometer": "m/s^2",
+    "gyroscope": "degree/s",
+    "time": "second and minute"
+  },
+  "states_are_synthetic": true,
+  "state_fraction_schedule": {
+    "normal_end": 0.2,
+    "disturbance_end": 0.5,
+    "pre_sliding_end": 0.85
+  },
+  "note": "Synthetic MPU6050 signals for pipeline development only. State labels are programmed signal regimes, not experimentally confirmed landslide labels."
+}

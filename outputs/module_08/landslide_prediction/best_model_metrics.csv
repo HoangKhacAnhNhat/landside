@@ -1,0 +1,4 @@
+split,model,accuracy,balanced_accuracy,macro_precision,macro_recall,macro_f1,weighted_f1
+train,random_forest,1.0,1.0,1.0,1.0,1.0,1.0
+validation,random_forest,1.0,1.0,1.0,1.0,1.0,1.0
+test,random_forest,1.0,1.0,1.0,1.0,1.0,1.0
