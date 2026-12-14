@@ -11,3 +11,5 @@ Ghi theo thứ tự thời gian. Plan gốc: commit `d9753d6`, sha256 `9088c034�
 - **D7.** Lệnh `gen` in tỷ lệ phá hoại của mọi tập, kể cả test (test 0,49, OOD 0,83) trước khi chạy G0. Đây là thuộc tính của bộ sinh, không phải kết quả mô hình. Không có tham số nào bị sửa sau khi thấy các số này.
 - **D8.** G2(i): coi là tái lập được nếu sai khác tuyệt đối lớn nhất trên các file metrics của M7/M8 nhỏ hơn 1e-9. Kết quả chạy lại: 4,4e-16 và 0.
 - **D9.** Mô hình HGB chính dùng cả `time_since_rain_start` (có trong danh sách đặc trưng của plan). Ablation HGB-noTime được báo cáo riêng.
+- **D10 (sau khi chạy mô hình).** Thêm G3 (`g3_consistency.py`) theo đề nghị kiểm tra lỗi "Sliding khi PWP 0,04 kPa": mọi đoạn Sliding phải bắt đầu đúng phút FS < 1 lần đầu, PWP tại đó cao hơn lúc bắt đầu mưa, và không có chuyển vị khi FS ≥ 1,20. Đây là kiểm tra bổ sung, không ảnh hưởng tới kết luận T2. Kết quả: PASS, 252/252 kịch bản; PWP lúc phá hoại 1,31–4,34 kPa.
+- **D11.** B-time không tìm được ngưỡng nào có FA ≤ 0,20 trên val, vì mọi kịch bản không phá hoại rồi cũng đạt cùng mức thời gian. Ngưỡng bằng +∞ nên D3 = 0, tức là luật thời gian không dùng được để dự báo.

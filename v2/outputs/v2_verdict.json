@@ -1,0 +1,15 @@
+{
+  "T2_verdict": "AI_EQUAL",
+  "flags": [],
+  "primary_baseline": "B-combo",
+  "b_vib_feature": "mpu_acc_dynamic_magnitude_peak_max",
+  "delta_d3": 0.10169491525423735,
+  "ci95": [
+    0.0,
+    0.22033898305084743
+  ],
+  "hgb_test_d3": 0.8983050847457628,
+  "hgb_test_fa": 0.14754098360655737,
+  "baseline_test_d3": 0.7966101694915254,
+  "baseline_test_fa": 0.11475409836065574
+}
