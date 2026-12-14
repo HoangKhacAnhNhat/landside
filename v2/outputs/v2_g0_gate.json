@@ -1,0 +1,16 @@
+{
+  "a_fail_fraction": 0.5107142857142857,
+  "a_pass": true,
+  "b_best_single_feature": "mpu_acc_x_rms",
+  "b_macro_f1_val": 0.5730330366116745,
+  "b_pass": true,
+  "c_clock_rule_macro_f1": 0.3452538813456139,
+  "c_pass": true,
+  "state_counts_train_val": {
+    "0": 17206,
+    "1": 4057,
+    "2": 3073,
+    "3": 5655
+  },
+  "G0": "PASS"
+}

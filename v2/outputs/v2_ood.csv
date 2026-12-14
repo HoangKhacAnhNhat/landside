@@ -1,0 +1,11 @@
+method,ood_d3,ood_fa,ood_n_fail,ood_n_nonfail,ood_lead_median_min,ood_n_alarmed_fail
+B-rain,0.9,0.5,50,10,31.0,45
+B-theta,0.9,0.5,50,10,28.5,46
+B-tilt,0.18,0.5,50,10,1.0,23
+B-time,0.0,0.0,50,10,,0
+B-vib,0.16,0.1,50,10,54.0,8
+B-combo,0.82,0.5,50,10,20.0,46
+HGB,0.84,0.5,50,10,9.0,49
+RF,0.86,0.6,50,10,10.0,49
+HGB-noMPU,0.84,0.5,50,10,17.0,45
+HGB-noTime,0.92,0.5,50,10,12.0,50
