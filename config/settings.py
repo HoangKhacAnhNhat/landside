@@ -3,11 +3,11 @@
 PROJECT_NAME = "landslide_simulation"
 
 GEOMETRY = {
-    "flume_length_m": 2.0,
-    "flume_width_m": 0.6,
-    "flume_height_m": 0.7,
-    "soil_depth_m": 0.45,
-    "slope_angle_deg": 20.0,
+    "flume_length_m": 0.7,
+    "flume_width_m": 0.5,
+    "flume_height_m": 0.4,
+    "soil_depth_m": 0.20,
+    "slope_angle_deg": 30.0,
 }
 
 SOIL = {
@@ -16,12 +16,12 @@ SOIL = {
 
 INITIAL = {
     # Giá trị giả định ban đầu; sẽ hiệu chỉnh bằng số đo thực nghiệm.
-    "moisture_initial_percent": 15.0,
+    "moisture_initial_percent": 20.0,
 }
 
 RAINFALL = {
     # Một cường độ mưa cố định; chỉ thay đổi thời gian mưa.
-    "intensity_mm_h": 90.0,
+    "intensity_mm_h": 40.0,
     "durations_min": [10, 20, 30],
 }
 
@@ -57,16 +57,19 @@ PORE_PRESSURE_MODEL = {
 # Tín hiệu dùng để kiểm thử pipeline; cần thay bằng dữ liệu cảm biến thật
 # khi lắp đặt mô hình thực nghiệm.
 MPU6050_SIMULATION = {
-    "sample_rate_hz": 50,
+    "sample_rate_hz": 10,
     "random_seed": 20261209,
     "gravity_m_s2": 9.80665,
+    "gravity_ema_alpha": 0.08,
+    "calibration_samples": 50,
+    "window_samples": 100,
     # Độ nhiễu trắng giả định của cảm biến.
     "acc_noise_std_m_s2": 0.025,
     "gyro_noise_std_deg_s": 0.12,
     # Tần số dao động cơ sở (Hz) và tần số rung bổ sung.
-    "base_vibration_hz": [1.2, 3.5],
-    "disturbance_vibration_hz": [4.0, 8.0],
-    "sliding_vibration_hz": [2.0, 6.0],
+    "base_vibration_hz": [0.8, 2.0],
+    "disturbance_vibration_hz": [1.5, 3.5],
+    "sliding_vibration_hz": [1.0, 3.0],
     # Ranh giới các chế độ tín hiệu theo tỷ lệ tổng thời gian kịch bản.
     # Đây là lịch trạng thái tổng hợp, không phải ngưỡng sạt lở thực nghiệm.
     "state_fractions": {
@@ -100,12 +103,18 @@ MPU6050_SIMULATION = {
 
 # Module 5: xử lý tín hiệu và trích xuất đặc trưng MPU6050.
 MPU6050_PROCESSING = {
-    "filter_type": "butterworth_lowpass",
-    "filter_order": 4,
-    "lowpass_cutoff_hz": 10.0,
-    "window_size_s": 1.0,
-    "window_stride_s": 1.0,
+    # Đồng bộ với ESP32 sender: 10 Hz, calibration 5 s, EMA alpha 0.08.
+    "sample_rate_hz": 10,
+    "calibration_samples": 50,
+    "gravity_ema_alpha": 0.08,
+    "gravity_m_s2": 9.80665,
+    "gravity_ema_alpha": 0.08,
+    "calibration_samples": 50,
+    "window_samples": 100,
+    "window_size_s": 10.0,
+    "window_stride_s": 10.0,
     "include_partial_window": False,
+    "feature_mode": "esp32_compatible_5_features",
 }
 
 
@@ -113,9 +122,9 @@ MPU6050_PROCESSING = {
 # Với 3 kịch bản hiện tại: train / validation / test mỗi tập một scenario.
 DATASET_SPLIT = {
     "scenario_to_split": {
-        "R90_T10": "train",
-        "R90_T20": "validation",
-        "R90_T30": "test",
+        "R40_T10": "train",
+        "R40_T20": "validation",
+        "R40_T30": "test",
     },
     "merge_tolerance_min": 0.5,
 }

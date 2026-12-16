@@ -1,4 +1,4 @@
 split,model,accuracy,balanced_accuracy,macro_precision,macro_recall,macro_f1,weighted_f1
 train,random_forest,1.0,1.0,1.0,1.0,1.0,1.0
-validation,random_forest,1.0,1.0,1.0,1.0,1.0,1.0
-test,random_forest,1.0,1.0,1.0,1.0,1.0,1.0
+validation,random_forest,0.9916492693110647,0.9859154929577465,0.9941860465116279,0.9859154929577465,0.9898124467178175,0.9915773661738454
+test,random_forest,0.9814471243042672,0.96875,0.9874371859296482,0.96875,0.9768900343642613,0.9810677785640965

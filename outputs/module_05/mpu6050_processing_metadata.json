@@ -1,15 +1,17 @@
 {
-  "input": "Module 4 raw MPU6050 signals",
-  "filter": {
-    "type": "butterworth_lowpass",
-    "order": 4,
-    "cutoff_hz": 10.0
-  },
-  "window": {
-    "size_s": 1.0,
-    "stride_s": 1.0,
-    "partial_window": false
-  },
-  "feature_note": "Features are calculated from filtered signals. Acceleration magnitude RMS contains gravity; acc_dynamic_magnitude_rms is calculated after subtracting the per-window mean of each acceleration axis.",
-  "label_note": "synthetic_state is inherited from Module 4 programmed signal regimes, not an experimentally confirmed landslide label."
+  "input": "Module 4 RAW MPU6050 or ESP32 RAW CSV",
+  "sample_rate_hz": 10,
+  "calibration_samples": 50,
+  "gravity_ema_alpha": 0.08,
+  "window_size_s": 10.0,
+  "window_stride_s": 10.0,
+  "feature_columns": [
+    "acc_magnitude_mean_g",
+    "dynamic_rms_g",
+    "dynamic_variance_m_s4",
+    "gyro_rms_deg_s",
+    "tilt_reference_mean_deg"
+  ],
+  "processing_note": "Calibration + gyro bias + causal 3-axis gravity EMA + 3D relative tilt. Existing derived columns are reused to prevent double processing. No Butterworth zero-phase filter is applied.",
+  "label_note": "synthetic_state is a simulated regime label, not an experimentally confirmed landslide label."
 }

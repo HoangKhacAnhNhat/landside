@@ -10,12 +10,12 @@
     "test": 91
   },
   "training_feature_range_percent": [
-    15.0,
-    18.75
+    20.0,
+    21.666666666666668
   ],
   "training_target_range_kpa": [
     0.0,
-    0.0450408061523838
+    1.0693805400831986
   ],
   "validation_feature_values_outside_training_range": 70,
   "test_feature_values_outside_training_range": 80,

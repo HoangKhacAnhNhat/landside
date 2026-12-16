@@ -1,4 +1,4 @@
 ﻿scenario_id,rainfall_intensity_mm_h,rainfall_duration_min,rainfall_total_mm,moisture_initial_percent
-R90_T10,90.0,10,15.0,15.0
-R90_T20,90.0,20,30.0,15.0
-R90_T30,90.0,30,45.0,15.0
+R40_T10,40.0,10,6.666666666666667,20.0
+R40_T20,40.0,20,13.333333333333334,20.0
+R40_T30,40.0,30,20.0,20.0

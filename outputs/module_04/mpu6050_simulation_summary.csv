@@ -1,0 +1,4 @@
+﻿scenario_id,sample_rate_hz,sample_count,feature_window_count,duration_min,acc_magnitude_mean_m_s2,acc_magnitude_max_m_s2,gyro_magnitude_rms_deg_s,synthetic_states,raw_file,feature_file
+R40_T10,10,42001,419,70.0,9.809289932250977,10.454062461853027,0.9000070691108704,"normal, disturbance, pre_sliding, sliding",R40_T10_mpu6050_raw.csv,R40_T10_mpu6050_features.csv
+R40_T20,10,48001,479,80.0,9.809087753295898,10.422967910766602,0.8839550614356995,"normal, disturbance, pre_sliding, sliding",R40_T20_mpu6050_raw.csv,R40_T20_mpu6050_features.csv
+R40_T30,10,54001,539,90.0,9.809032440185547,10.412596702575684,0.8683949708938599,"normal, disturbance, pre_sliding, sliding",R40_T30_mpu6050_raw.csv,R40_T30_mpu6050_features.csv

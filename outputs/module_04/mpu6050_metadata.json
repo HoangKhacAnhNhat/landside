@@ -1,15 +1,23 @@
 {
-  "sample_rate_hz": 50,
-  "units": {
-    "accelerometer": "m/s^2",
-    "gyroscope": "degree/s",
-    "time": "second and minute"
-  },
+  "sample_rate_hz": 10,
+  "calibration_samples": 50,
+  "calibration_duration_sec": 5,
+  "gravity_ema_alpha": 0.08,
+  "window_samples": 100,
+  "window_duration_sec": 10,
+  "tilt_definition": "3D angle between initial gravity vector (mean of first 50 samples) and current EMA gravity vector",
+  "feature_columns": [
+    "acc_magnitude_mean_g",
+    "dynamic_rms_g",
+    "dynamic_variance_m_s4",
+    "gyro_rms_deg_s",
+    "tilt_reference_mean_deg"
+  ],
   "states_are_synthetic": true,
   "state_fraction_schedule": {
     "normal_end": 0.2,
     "disturbance_end": 0.5,
     "pre_sliding_end": 0.85
   },
-  "note": "Synthetic MPU6050 signals for pipeline development only. State labels are programmed signal regimes, not experimentally confirmed landslide labels."
+  "note": "Synthetic MPU6050 signals processed with the ESP32-style pipeline. First 50 samples are calibration only and excluded from feature windows. The final incomplete 100-sample window is discarded, matching the sender. Synthetic states are programmed regimes, not experimentally confirmed landslide labels. Simulation and firmware tilt calculation must use the same 3D definition for strict feature comparability."
 }

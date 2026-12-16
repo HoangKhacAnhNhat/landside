@@ -1,20 +1,20 @@
 {
   "project_name": "landslide_simulation",
   "geometry": {
-    "flume_length_m": 2.0,
-    "flume_width_m": 0.6,
-    "flume_height_m": 0.7,
-    "soil_depth_m": 0.45,
-    "slope_angle_deg": 20.0
+    "flume_length_m": 0.7,
+    "flume_width_m": 0.5,
+    "flume_height_m": 0.4,
+    "soil_depth_m": 0.2,
+    "slope_angle_deg": 30.0
   },
   "soil": {
     "soil_type": "coarse_sand"
   },
   "initial": {
-    "moisture_initial_percent": 15.0
+    "moisture_initial_percent": 20.0
   },
   "rainfall": {
-    "intensity_mm_h": 90.0,
+    "intensity_mm_h": 40.0,
     "durations_min": [
       10,
       20,
@@ -33,25 +33,25 @@
   },
   "scenarios": [
     {
-      "scenario_id": "R90_T10",
-      "rainfall_intensity_mm_h": 90.0,
+      "scenario_id": "R40_T10",
+      "rainfall_intensity_mm_h": 40.0,
       "rainfall_duration_min": 10,
-      "rainfall_total_mm": 15.0,
-      "moisture_initial_percent": 15.0
+      "rainfall_total_mm": 6.666666666666667,
+      "moisture_initial_percent": 20.0
     },
     {
-      "scenario_id": "R90_T20",
-      "rainfall_intensity_mm_h": 90.0,
+      "scenario_id": "R40_T20",
+      "rainfall_intensity_mm_h": 40.0,
       "rainfall_duration_min": 20,
-      "rainfall_total_mm": 30.0,
-      "moisture_initial_percent": 15.0
+      "rainfall_total_mm": 13.333333333333334,
+      "moisture_initial_percent": 20.0
     },
     {
-      "scenario_id": "R90_T30",
-      "rainfall_intensity_mm_h": 90.0,
+      "scenario_id": "R40_T30",
+      "rainfall_intensity_mm_h": 40.0,
       "rainfall_duration_min": 30,
-      "rainfall_total_mm": 45.0,
-      "moisture_initial_percent": 15.0
+      "rainfall_total_mm": 20.0,
+      "moisture_initial_percent": 20.0
     }
   ],
   "notes": [

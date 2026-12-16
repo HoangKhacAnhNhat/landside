@@ -3,37 +3,37 @@
     "precision": 1.0,
     "recall": 1.0,
     "f1-score": 1.0,
-    "support": 1080.0
+    "support": 107.0
   },
   "Disturbance": {
     "precision": 1.0,
     "recall": 1.0,
     "f1-score": 1.0,
-    "support": 1620.0
+    "support": 163.0
   },
   "Pre-sliding": {
-    "precision": 1.0,
+    "precision": 0.949748743718593,
     "recall": 1.0,
-    "f1-score": 1.0,
-    "support": 1890.0
+    "f1-score": 0.9742268041237113,
+    "support": 189.0
   },
   "Sliding": {
     "precision": 1.0,
-    "recall": 1.0,
-    "f1-score": 1.0,
-    "support": 810.0
+    "recall": 0.875,
+    "f1-score": 0.9333333333333333,
+    "support": 80.0
   },
-  "accuracy": 1.0,
+  "accuracy": 0.9814471243042672,
   "macro avg": {
-    "precision": 1.0,
-    "recall": 1.0,
-    "f1-score": 1.0,
-    "support": 5400.0
+    "precision": 0.9874371859296482,
+    "recall": 0.96875,
+    "f1-score": 0.9768900343642613,
+    "support": 539.0
   },
   "weighted avg": {
-    "precision": 1.0,
-    "recall": 1.0,
-    "f1-score": 1.0,
-    "support": 5400.0
+    "precision": 0.9823794296156105,
+    "recall": 0.9814471243042672,
+    "f1-score": 0.9810677785640965,
+    "support": 539.0
   }
 }

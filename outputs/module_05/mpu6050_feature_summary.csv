@@ -1,4 +1,4 @@
-﻿scenario_id,raw_sample_count,window_count,window_size_s,window_stride_s,filter,cutoff_hz,feature_file
-R90_T10,210001,4200,1.0,1.0,butterworth_lowpass,10.0,R90_T10_mpu6050_features.csv
-R90_T20,240001,4800,1.0,1.0,butterworth_lowpass,10.0,R90_T20_mpu6050_features.csv
-R90_T30,270001,5400,1.0,1.0,butterworth_lowpass,10.0,R90_T30_mpu6050_features.csv
+﻿scenario_id,raw_sample_count,window_count,sample_rate_hz,calibration_samples,gravity_ema_alpha,window_size_s,window_stride_s,feature_file
+R40_T10,42001,419,10.0,50,0.08,10.0,10.0,R40_T10_mpu6050_features.csv
+R40_T20,48001,479,10.0,50,0.08,10.0,10.0,R40_T20_mpu6050_features.csv
+R40_T30,54001,539,10.0,50,0.08,10.0,10.0,R40_T30_mpu6050_features.csv
