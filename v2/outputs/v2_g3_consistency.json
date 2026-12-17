@@ -1,0 +1,8 @@
+{
+  "scenarios_with_sliding": 252,
+  "inconsistent": [],
+  "pwp_at_failure_kpa_min": 1.3129735919934453,
+  "pwp_at_failure_kpa_median": 2.4451170927768704,
+  "max_velocity_when_fs_ge_1_20_before_failure": 0.0,
+  "G3": "PASS"
+}

@@ -1,0 +1,68 @@
+{
+  "commit": "9be6b87",
+  "outputs/module_07/virtual_pwp/best_model_metrics.csv": {
+    "max_abs_diff": 4.440892098500626e-16,
+    "rerun": [
+      {
+        "split": "train",
+        "model": "linear_regression",
+        "mae_kpa": 0.01778918842847745,
+        "rmse_kpa": 0.018848551578363168,
+        "r2": 0.0010755718792954116
+      },
+      {
+        "split": "validation",
+        "model": "linear_regression",
+        "mae_kpa": 0.42388920714767647,
+        "rmse_kpa": 0.5446988813575516,
+        "r2": -1.3600580995690055
+      },
+      {
+        "split": "test",
+        "model": "linear_regression",
+        "mae_kpa": 0.8348098818764856,
+        "rmse_kpa": 1.0785927469664265,
+        "r2": -1.4098076913351791
+      }
+    ]
+  },
+  "outputs/module_08/landslide_prediction/best_model_metrics.csv": {
+    "max_abs_diff": 0.0,
+    "rerun": [
+      {
+        "split": "train",
+        "model": "random_forest",
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      {
+        "split": "validation",
+        "model": "random_forest",
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      },
+      {
+        "split": "test",
+        "model": "random_forest",
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0
+      }
+    ]
+  },
+  "time_rule_test_macro_f1": 1.0,
+  "single_feature_test_macro_f1": 1.0,
+  "single_feature": "acc_z_std",
+  "G2_original_reproduced": true
+}
