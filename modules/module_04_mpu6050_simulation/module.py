@@ -1,4 +1,5 @@
 import json
+import os
 import pandas as pd
 
 from config import settings
@@ -29,7 +30,32 @@ def run_module(scenarios):
         raw_path = output_dir / f"{scenario_id}_mpu6050_raw.csv"
         feature_path = output_dir / f"{scenario_id}_mpu6050_features.csv"
 
-        signal_df.to_csv(raw_path, index=False, encoding="utf-8-sig")
+        print("\n========== DEBUG MODULE 4 ==========")
+        print("ROOT:", repr(str(OUTPUT_DIR.parent)))
+        print("OUTPUT_DIR:", repr(str(output_dir)))
+        print("RAW_PATH:", repr(str(raw_path)))
+        print("PATH TYPE:", type(raw_path))
+        print("DIR EXISTS:", output_dir.exists())
+        print("DIR IS DIRECTORY:", output_dir.is_dir())
+        print("PATH LENGTH:", len(str(raw_path)))
+
+        try:
+            with open(raw_path, "w", encoding="utf-8-sig") as f:
+                f.write("test\n")
+
+            os.remove(raw_path)
+
+            signal_df.to_csv(
+                raw_path,
+                index=False,
+                encoding="utf-8-sig"
+            )
+
+            print("SAVE RAW SUCCESS")
+
+        except Exception as e:
+            print("SAVE RAW ERROR:", repr(e))
+            raise
         feature_df.to_csv(feature_path, index=False, encoding="utf-8-sig")
 
         signal_df.to_csv(

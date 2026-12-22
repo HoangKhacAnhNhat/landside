@@ -1,29 +1,183 @@
 {
-  "module": "Module 7 - AI Virtual PWP Sensor",
+  "module": "AI1 virtual PWP - full normalized moisture range",
   "feature": "feature_soil_moisture_percent",
   "target": "target_pore_pressure_kpa",
-  "selected_model": "linear_regression",
-  "selection_rule": "Lowest validation MAE; test split was not used for model selection.",
-  "split_rows": {
-    "train": 71,
-    "validation": 81,
-    "test": 91
+  "selected_model": "polynomial_ridge_5",
+  "rows": {
+    "train": 2673,
+    "validation": 1215,
+    "test": 1215
   },
-  "training_feature_range_percent": [
-    20.0,
-    21.666666666666668
-  ],
-  "training_target_range_kpa": [
+  "initial_moisture_levels": [
     0.0,
-    1.0693805400831986
+    5.0,
+    10.0,
+    15.0,
+    20.0,
+    25.0,
+    30.0,
+    35.0,
+    40.0,
+    45.0,
+    50.0,
+    55.0,
+    60.0,
+    65.0,
+    70.0,
+    75.0,
+    80.0,
+    85.0,
+    90.0,
+    95.0,
+    100.0
   ],
-  "validation_feature_values_outside_training_range": 70,
-  "test_feature_values_outside_training_range": 80,
-  "scientific_limitations": [
-    "PWP labels are synthetic outputs from Module 3, not measured pore pressure.",
-    "Only one input feature (soil moisture) is used; wetting/drainage hysteresis may make the mapping non-unique.",
-    "Each split currently contains a different rainfall-duration scenario, so validation/test assess scenario transfer and may require extrapolation.",
-    "Only one training scenario and 71 training rows are currently available; results are preliminary."
+  "feature_range_percent": [
+    0.0,
+    100.0
   ],
-  "model_file": "best_virtual_pwp_model.joblib"
+  "split_initial_moisture_levels": {
+    "train": [
+      0.0,
+      15.0,
+      20.0,
+      35.0,
+      40.0,
+      55.0,
+      60.0,
+      75.0,
+      80.0,
+      95.0,
+      100.0
+    ],
+    "validation": [
+      5.0,
+      25.0,
+      45.0,
+      65.0,
+      85.0
+    ],
+    "test": [
+      10.0,
+      30.0,
+      50.0,
+      70.0,
+      90.0
+    ]
+  },
+  "validation_comparison": [
+    {
+      "model": "polynomial_ridge_5",
+      "mae_kpa": 1.0247443634274351,
+      "rmse_kpa": 1.291654237018315,
+      "r2": 0.516559982124187
+    },
+    {
+      "model": "polynomial_ridge_4",
+      "mae_kpa": 1.0259686289708092,
+      "rmse_kpa": 1.2930345319049508,
+      "r2": 0.5155261972194743
+    },
+    {
+      "model": "polynomial_ridge_3",
+      "mae_kpa": 1.0325124729451962,
+      "rmse_kpa": 1.2985651850388085,
+      "r2": 0.5113728867485041
+    },
+    {
+      "model": "polynomial_ridge_2",
+      "mae_kpa": 1.0396226134008182,
+      "rmse_kpa": 1.307584087110169,
+      "r2": 0.5045620101773971
+    },
+    {
+      "model": "random_forest",
+      "mae_kpa": 1.0728579884853229,
+      "rmse_kpa": 1.3356846741691255,
+      "r2": 0.48303881381565794
+    },
+    {
+      "model": "extra_trees",
+      "mae_kpa": 1.1836445213394233,
+      "rmse_kpa": 1.4826713789121686,
+      "r2": 0.3629993730775043
+    },
+    {
+      "model": "hist_gradient_boosting",
+      "mae_kpa": 1.3953764038878165,
+      "rmse_kpa": 1.7113352431427156,
+      "r2": 0.15136636634371037
+    },
+    {
+      "model": "dummy_mean",
+      "mae_kpa": 1.6445819961817594,
+      "rmse_kpa": 1.8663092478420098,
+      "r2": -0.009293014909443231
+    }
+  ],
+  "metrics": [
+    {
+      "split": "train",
+      "model": "polynomial_ridge_5",
+      "mae_kpa": 1.0609124759660113,
+      "rmse_kpa": 1.3342933583466876,
+      "r2": 0.4467576760416798
+    },
+    {
+      "split": "validation",
+      "model": "polynomial_ridge_5",
+      "mae_kpa": 1.0247443634274351,
+      "rmse_kpa": 1.291654237018315,
+      "r2": 0.516559982124187
+    },
+    {
+      "split": "test",
+      "model": "polynomial_ridge_5",
+      "mae_kpa": 1.0772223543891166,
+      "rmse_kpa": 1.328527438496815,
+      "r2": 0.4006255200760789
+    }
+  ],
+  "test_metrics_by_initial_moisture": [
+    {
+      "initial_moisture_percent": 10.0,
+      "rows": 243,
+      "mae_kpa": 0.45626259484716813,
+      "rmse_kpa": 0.5242652585443309,
+      "r2": 0.1411217844664735
+    },
+    {
+      "initial_moisture_percent": 30.0,
+      "rows": 243,
+      "mae_kpa": 1.1069408648429553,
+      "rmse_kpa": 1.2786373267557143,
+      "r2": 0.060594769510590396
+    },
+    {
+      "initial_moisture_percent": 50.0,
+      "rows": 243,
+      "mae_kpa": 1.2718917775504972,
+      "rmse_kpa": 1.5072444978478605,
+      "r2": 0.01916945437493134
+    },
+    {
+      "initial_moisture_percent": 70.0,
+      "rows": 243,
+      "mae_kpa": 1.2671447263471691,
+      "rmse_kpa": 1.5285127234739706,
+      "r2": -0.00870618669272405
+    },
+    {
+      "initial_moisture_percent": 90.0,
+      "rows": 243,
+      "mae_kpa": 1.2838718083577938,
+      "rmse_kpa": 1.5188881385377024,
+      "r2": 0.003956858699682431
+    }
+  ],
+  "limitations": [
+    "0-100% is a normalized sensor-input scale, not calibrated volumetric water content.",
+    "PWP targets are synthetic outputs of unchanged Module 3, not physical sensor measurements.",
+    "The only AI input is soil moisture. The same moisture may map to different PWP values because wetting/drainage history is not provided.",
+    "The model is an approximate surrogate of the Module 3 label generator, not a validated physical PWP sensor."
+  ]
 }

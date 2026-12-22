@@ -6,9 +6,12 @@
     "feature_soil_moisture_percent",
     "predicted_pore_pressure_kpa",
     "acc_magnitude_mean_g",
-    "gyro_rms_deg_s"
+    "dynamic_rms_g",
+    "dynamic_variance_m_s4",
+    "gyro_rms_deg_s",
+    "tilt_reference_mean_deg"
   ],
-  "input_feature_count": 4,
+  "input_feature_count": 7,
   "label": "landslide_state",
   "split_rows": {
     "train": 419,
@@ -17,31 +20,40 @@
   },
   "class_counts": {
     "train": {
-      "Pre-sliding": 147,
-      "Disturbance": 127,
+      "Warning": 274,
       "Normal": 83,
-      "Sliding": 62
+      "Critical": 62
     },
     "validation": {
-      "Pre-sliding": 168,
-      "Disturbance": 145,
+      "Warning": 313,
       "Normal": 95,
-      "Sliding": 71
+      "Critical": 71
     },
     "test": {
-      "Pre-sliding": 189,
-      "Disturbance": 163,
+      "Warning": 352,
       "Normal": 107,
-      "Sliding": 80
+      "Critical": 80
     }
   },
-  "pwp_input_source": "Module 7 AI-predicted PWP, not Module 3 simulated PWP feature column.",
+  "pwp_input_source": "AI1 saved model from Module 7; Module 3 PWP is retained only for output comparison.",
+  "class_mapping": {
+    "Normal": [
+      "normal"
+    ],
+    "Warning": [
+      "disturbance",
+      "pre_sliding"
+    ],
+    "Critical": [
+      "sliding"
+    ]
+  },
   "limitations": [
-    "Labels originate from synthetic state regimes in Module 4, not independently observed landslide events.",
-    "The current split assigns one rainfall-duration scenario to each split; performance reflects transfer across these synthetic scenarios only.",
-    "AI1 PWP predictions have weak validation/test performance in Module 7, so uncertainty in virtual PWP propagates into AI2.",
-    "The current MPU6050 signals are simulated; real sensor noise, installation effects and mechanical movement must be validated experimentally.",
-    "Do not interpret the classifier output as a calibrated real-world landslide probability or safety alarm threshold."
+    "Labels originate from synthetic state regimes, not independently observed landslide events.",
+    "AI1 PWP predictions are approximate and inherit the errors of Module 7.",
+    "MPU6050 signals are simulated; real sensor noise, installation effects and mechanical movement require experimental validation.",
+    "The classifier output is not a calibrated real-world landslide probability or a validated safety alarm threshold.",
+    "The same saved AI1 model is used for train, validation, test and deployment. This assumes the AI1 training data are separate from Dataset B; if they overlap, use out-of-fold AI1 predictions for AI2 training."
   ],
   "artifacts": [
     "best_landslide_classifier.joblib",

@@ -44,7 +44,7 @@ MOISTURE_MODEL = {
 # Module 3: mô hình áp lực nước lỗ rỗng dương dạng hiện tượng.
 # Các giá trị này là giả định mô phỏng, không phải thông số đo của cát.
 PORE_PRESSURE_MODEL = {
-    "critical_moisture_percent": 18.0,
+    "critical_moisture_percent": 5.0,
     "upper_moisture_reference_percent": 45.0,
     "moisture_response_time_min": 8.0,
     "generation_rate_kpa_per_min": 0.18,

@@ -1,5 +1,4 @@
-,pred_Normal,pred_Disturbance,pred_Pre-sliding,pred_Sliding
-actual_Normal,107,0,0,0
-actual_Disturbance,0,163,0,0
-actual_Pre-sliding,0,0,189,0
-actual_Sliding,0,0,10,70
+,pred_Normal,pred_Warning,pred_Critical
+actual_Normal,107,0,0
+actual_Warning,0,351,1
+actual_Critical,0,0,80

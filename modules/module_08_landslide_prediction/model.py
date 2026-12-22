@@ -1,5 +1,9 @@
 """Candidate classifiers for Module 8."""
-from sklearn.ensemble import ExtraTreesClassifier, RandomForestClassifier, HistGradientBoostingClassifier
+from sklearn.ensemble import (
+    ExtraTreesClassifier,
+    RandomForestClassifier,
+    HistGradientBoostingClassifier,
+)
 from sklearn.linear_model import LogisticRegression
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import StandardScaler
@@ -10,11 +14,15 @@ def build_classifiers(random_state: int = 42):
     return {
         "logistic_regression": Pipeline([
             ("scaler", StandardScaler()),
-            ("model", LogisticRegression(max_iter=3000, class_weight="balanced", random_state=random_state)),
+            ("model", LogisticRegression(
+                max_iter=3000, class_weight="balanced", random_state=random_state
+            )),
         ]),
         "svm_rbf": Pipeline([
             ("scaler", StandardScaler()),
-            ("model", SVC(kernel="rbf", C=3.0, gamma="scale", class_weight="balanced")),
+            ("model", SVC(
+                kernel="rbf", C=3.0, gamma="scale", class_weight="balanced"
+            )),
         ]),
         "random_forest": RandomForestClassifier(
             n_estimators=300, max_depth=12, min_samples_leaf=2,

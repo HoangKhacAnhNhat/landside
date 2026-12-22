@@ -5,35 +5,29 @@
     "f1-score": 1.0,
     "support": 107.0
   },
-  "Disturbance": {
+  "Warning": {
     "precision": 1.0,
-    "recall": 1.0,
-    "f1-score": 1.0,
-    "support": 163.0
+    "recall": 0.9971590909090909,
+    "f1-score": 0.9985775248933144,
+    "support": 352.0
   },
-  "Pre-sliding": {
-    "precision": 0.949748743718593,
+  "Critical": {
+    "precision": 0.9876543209876543,
     "recall": 1.0,
-    "f1-score": 0.9742268041237113,
-    "support": 189.0
-  },
-  "Sliding": {
-    "precision": 1.0,
-    "recall": 0.875,
-    "f1-score": 0.9333333333333333,
+    "f1-score": 0.9937888198757764,
     "support": 80.0
   },
-  "accuracy": 0.9814471243042672,
+  "accuracy": 0.9981447124304267,
   "macro avg": {
-    "precision": 0.9874371859296482,
-    "recall": 0.96875,
-    "f1-score": 0.9768900343642613,
+    "precision": 0.9958847736625515,
+    "recall": 0.9990530303030303,
+    "f1-score": 0.9974554482563636,
     "support": 539.0
   },
   "weighted avg": {
-    "precision": 0.9823794296156105,
-    "recall": 0.9814471243042672,
-    "f1-score": 0.9810677785640965,
+    "precision": 0.9981676172152363,
+    "recall": 0.9981447124304267,
+    "f1-score": 0.9981491546428733,
     "support": 539.0
   }
 }
